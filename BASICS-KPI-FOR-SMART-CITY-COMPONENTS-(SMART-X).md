@@ -3,79 +3,189 @@
 The ideological model proposed in fig. 1 is an excerpt from the work proposed in [1]. This section aims to provide some basic indicators for defining the objectives to be achieved, especially for developing countries.
 
 ![model](https://github.com/pape-barro/basics_kpi/blob/master/framework.png)
+
 Figure 1: Ideological model
 
-The considered objective indicators to provide the theoretical model have been mostly predefined by ITU through another perspective of the smart city paradigm. However, the objectives remain practically the same. A selective study was carried out and allowed for each given component, to propose a certain number of indicators that may be necessary to appreciate its objectivity (see table1).
+The considered objective indicators to provide the theoretical model have been mostly predefined by ITU [2] through another perspective of the smart city paradigm. However, the objectives remain practically the same. A selective study was carried out and allowed for each given component, to propose a certain number of indicators that may be necessary to appreciate its objectivity (see table1).
 
-smart urbanization :
+1. smart urbanization :
+----------------------
+```
+- 1. Percentage of the city designated as a pedestrian/car-free zone;
+- 2. The existence of urban development and spatial planning strategies or documents at the city level;
+```
+
+2. smart economy :
+-----------------
+```
+- 1. Research and Development expenditure as a percentage of city Gross Domestic Product (GDP);
+- 2. Number of new patents granted per 100,000 inhabitants per year;
+- 3. Percentage of small and medium-sized enterprises (SMEs);
+- 4. Percentage of the total city labour force that is unemployed
+- 5. Percentage of the city youth labour force that is unemployed
+```
+
+3. smart environment :
+---------------------
+```
+- 1. Air quality index (AQI) based on reported value for: Particulate matter (PM10, and PM2.5); NO2 (nitrogen dioxide); SO2 (Sulphur dioxide); and O3 (ozone);
+- 2. Greenhouse gas (GHG) emissions per capita;
+- 3. Percentage of households covered by an audited Water Safety Plan;
+- 4. Water consumption per capita;
+- 5. Freshwater consumption;
+- 6. Percentage of wastewater receiving treatment (Primary, Secondary, Tertiary);
+- 7. The percentage of solid waste dealt with in the following ways should be reported on: disposed to sanitary landfills; burnt in an open area; incinerated; disposed to an open dump; recycled; and other (with regard to the total amount of solid waste produced);
+- 8. Percentage of mobile network antenna sites in compliance with EMF exposure guidelines;
+- 9. Green area per 100,000 inhabitants;
+```
+
+4. smart technology :
 -------------------
 ```
-- 1. Percentage of the city designated as a pedestrian/car-free zone
-- 2. The existence of urban development and spatial planning strategies or documents at the city level
+- 1. Household Internet Access;
+- 2. Fixed Broadland Subscription;
+- 3. Wireless broadband subscriptions per 100;000 inhabitants;
+- 4. Wireless Broadband Coverage (3G, 4G and +);
+- 5. Percentage implementation of smart water meters;
+- 6. Percentage of implementation of smart electricity meters;
+- 7. Percentage of urban public transport stops for which traveller information is dynamically available to the public in real time;
+- 8. Percentage of major streets monitored by ICT;
+- 9. Percentage of drainage/storm water system monitored by ICT;
+- 10. Percentage of road intersections using adaptive traffic control or prioritization measures;
 ```
 
-smart urbanization :
+5. smart energy :
+-----------------
+```
+- 1. Average number of electrical interruptions per customer per year;
+- 2. Average length of electrical interruptions;
+- 3. Percentage of households with authorized access to electricity;
+- 4. Percentage of renewable energy consumed in the city;
+- 5. Electricity consumption per capita;
+- 6. Energy consumption of public buildings;
+```
+
+6. smart mobility :
+------------------
+```
+- 1. Length of public transport network per 100,000 inhabitants;
+- 2. Percentage of the city population that has convenient access (within 0.5 km) to public transport;
+- 3. Length of bicycle paths and lanes per 100,000 population;
+- 4. The percentage of people using various forms of transportation to travel to work;
+- 5. Ratio of travel time during the peak periods to travel time at free-flow periods;
+```
+
+7. smart Health :
+-----------------
+```
+- 1. Percentage of city inhabitants with electronic health records;
+- 2. Average life expectancy;
+- 3. Maternal deaths per 100,000 live births;
+- 4. Number of in-patient public hospital beds per 100,000 inhabitants;
+- 5. Percentage of inhabitants covered by basic health insurance or a public health system;
+```
+
+8. smart security :
 -------------------
 ```
+- 1. Number of natural disaster-related deaths per 100,000 inhabitants;
+- 2. Natural disaster-related economic losses as a percentage of the city’s GDP;
+- 3. Implementation of risk and vulnerability assessments for disaster mitigation;
+- 4. Percentage of inhabitants living in a zone subject to natural hazards;
+- 5. Average response time for Emergency Services;
+- 6. Number of police officers per 100,000 inhabitants;
+- 7. Number of firefighters per 100,000 inhabitants;
+- 8. Violent crime rate per 100,000 inhabitants;
+- 9. Traffic fatalities per 100,000 inhabitants;
+- 10. Percentage of local food supplied from within 100 km of the urban area;
 ```
 
-smart urbanization :
+9. smart government or governance :
 -------------------
 ```
+- 1. Percentage and number of inventoried open datasets that are published;
+- 2. Number of public services delivered through electronic means;
+- 3. Percentage of public sector procurement activities that are conducted electronically;
 ```
 
-smart urbanization :
+10. smart education :
+--------------------
+```
+- 1. Percentage of students with classroom access to ICT facilities;
+- 2. Percentage of school-aged population enrolled in schools;
+- 3. Higher level education degrees per 100,000 inhabitants;
+- 4. Adult literacy rate;
+```
+
+11. smart infrastructure :
+-------------------------
+```
+- 1. Percentage of households with access to a basic water supply;
+- 2. Percentage of households with a safely managed drinking water service;
+- 3. Percentage of water loss in the water distribution system;
+- 4. Percentage of households served by wastewater collection;
+- 5. Percentage of households with access to basic sanitation facilities;
+- 6. Percentage of households with regular solid waste collection;
+- 7. Number of the cultural institutions per 100,000 inhabitants;
+```
+
+12. smart industry [3][4] :
+--------------------------
+```
+- 1. Productivity rate (the quantity of products delivered in relation to a number of hours of work or operation);
+- 2. Production level (the number of orders actually produced over the period);
+- 3. Unused production capacity (Available volume - sales volume in progress);
+- 4. Average duration of the production cycle;
+- 5. Reliability of schedules and forecasts ((Production / planned production) x 100);
+- 6. Density of the queues ((Production volume in progress / volume of production achieved) / 100);
+- 7. Delivery time (Number of days between the date of the order and the date of actual availability of the product to the customer);
+- 8. Number of deliveries received on time (comparison between the number of orders and the number of delivery compliances);
+- 9. Turnover rate of stocks (turnover / average stock (beginning of year stock + end-of-year stock / 2));
+- 10. Level of work in progress (Comparison between the level of the work in progress at a given period compared to the current period);
+- 11. Critical stock coverage (Duration (in days) of consumption of critical stocks);
+- 12. Breakdown rate due to breaks (Number of days of operation/number of days off);
+- 13. number of days in advance of stocks (stocks of work in progress / total stock);
+- 14. Reliability of equipment ((Finished goods compliant / total production) x 100);
+- 15. Number of machine failures ((machine downtime / total running time) x 100);
+- 16. Stop cost per equipment (total machine downtime (breakdown, maintenance ...) x cost / day);
+- 17. Rate of compliant products ((Number of non-compliant products / total production) x 100);
+- 18. Scrap Rate ((Scrap Number / Total Task Volume) x 100);
+```
+
+13. smart farming [5] :
 -------------------
 ```
+- 1. Crop production per drop of water withdrawn (kilograms of crop produced per cubic meter of water per year);
+- 2. Water-stress ratio (water demand/water supply in cubic meters);
+- 3. Food production per unit of GHG emissions (tons of food produced per year per ton of CO2 equivalent);
+- 4. Conversion of natural ecosystems (e.g., forests, wetlands) to agricultural land (crop and pasture) (hectares of converted land per year);
+- 5. Share of agricultural land over X years that was stable, share that shifted to natural land, and share that grew from conversion of natural land (percent);
+- 6. Share of agricultural land affected by soil erosion (percent);
+- 7. Percent change in net primary productivity (NPP) across agricultural land (percent);
+- 8. Soil organic matter (carbon) content (tons of carbon per hectare);
+- 9. Nutrient input balances on agricultural land (i.e., difference between nitrogen [N] and phosphorus [P] inputs and outputs) (kilograms of N and P per hectare of agricultural land);
+- 10. Fertilizer applied per unit of arable land (tons of nutrients per hectare of arable land);
+- 11. Pesticide use per unit of cropland (tons of active ingredient applied per hectare);
 ```
 
-smart urbanization :
--------------------
+14. smart housing :
+------------------
 ```
-```
-
-smart urbanization :
--------------------
-```
-```
-
-smart urbanization :
--------------------
-```
+- 1. Percentage area of public buildings with recognized sustainability certifications for ongoing operations;
+- 2. Percentage area of public buildings using integrated ICT systems to automate building management;
+- 3. Percentage of inhabitants living in slums, informal settlements or inadequate housing;
+- 4. Percentage expenditure of income for housing;
 ```
 
-smart urbanization :
--------------------
-```
-```
+table 1: Objective indicators for each given component
 
-smart urbanization :
--------------------
-```
-```
-
-smart urbanization :
--------------------
-```
-```
-
-smart urbanization :
--------------------
-```
-```
-
-smart urbanization :
--------------------
-```
-```
-
-smart urbanization :
--------------------
-```
-```
-
-table 1: objective indicators
 # References:
 * [1] Pape Abdoulaye Barro, Jules Degila, Marco Zennaro, Samuel Fosso Wamba, T: Towards Smart and Sustainable Future Cities Based on Internet of Things for Developing Countries: What Approach for Africa?, EAI, http://dx.doi.org/10.4108/eai.11-9-2018.155481.
 
-* [1] ITU, T: Collection Methodology for Key Performance Indicators for Smart, https://www.itu.int/en/publications/Documents/tsb/2017-U4SSC-Collection-Methodology/index.html
+* [2] ITU, T: Collection Methodology for Key Performance Indicators for Smart, https://www.itu.int/en/publications/Documents/tsb/2017-U4SSC-Collection-Methodology/index.html.
+
+* [3] 
+
+* [4] 
+
+* [5]  K. R., CRAIG, H., & NORBERT, H. (2014, 6). INDICATORS OF SUSTAINABLE AGRICULTURE: A SCOPING ANALYSIS. World resources institute: https://www.wri.org/sites/default/files/wrr_installment_6_sustainable_agruiculture_indicators.pdf
