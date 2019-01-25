@@ -184,8 +184,8 @@ table 1: Objective indicators for each given component
 
 * [2] ITU, T: Collection Methodology for Key Performance Indicators for Smart, https://www.itu.int/en/publications/Documents/tsb/2017-U4SSC-Collection-Methodology/index.html.
 
-* [3] 
+* [3] The Singapore Smart Industry Readiness Index: Catalysing the transformation of manufacturing. https://www.gov.sg/~/sgpcmedia/media_releases/edb/press_release/P-20171113-1/attachment/The%20Singapore%20Smart%20Industry%20Readiness%20Index%20-%20Whitepaper_final.pdf
 
-* [4] 
+* [4] C. M. (2017, 11 14). 25 indicateurs de performance industrielle pour les unités de production. Retrieved from Le blog de la performance industrielle: https://blog.fr-techteam.com/25-indicateurs-de-performance-industrielle-pour-les-unites-de-production
 
 * [5]  K. R., CRAIG, H., & NORBERT, H. (2014, 6). INDICATORS OF SUSTAINABLE AGRICULTURE: A SCOPING ANALYSIS. World resources institute: https://www.wri.org/sites/default/files/wrr_installment_6_sustainable_agruiculture_indicators.pdf
