@@ -177,7 +177,21 @@ The considered objective indicators to provide the theoretical model have been m
 - 4. Percentage expenditure of income for housing;
 ```
 
-table 1: Objective indicators for each given component
+# Technological factors:
+In addition to these objective indicators, we have defined a number of intrinsic indicators or technological factors enabling the developing country to position its cities towards smart and sustainable cities.
+
+``` 
+1 -  Low energy for the whole system ;
+2 -  Renewable energy for the whole system ;
+3 -  Low cost of deployment ;
+4 -  Partially processed data locally before routing to a remote server ;
+5 -  The system must guarantee high availability ;
+6 -  The system must guarantee elasticity  ;
+7 -  Data should be shareable  ;
+8 -  Data should be monitorable  ;
+9 -  Data should be free to use  ;
+10 -  The system must guarantee several communication options for a variety of uses .
+```
 
 # References:
 * [1] Pape Abdoulaye Barro, Jules Degila, Marco Zennaro, Samuel Fosso Wamba, T: Towards Smart and Sustainable Future Cities Based on Internet of Things for Developing Countries: What Approach for Africa?, EAI, http://dx.doi.org/10.4108/eai.11-9-2018.155481.
