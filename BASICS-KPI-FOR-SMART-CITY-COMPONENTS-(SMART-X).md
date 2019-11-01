@@ -193,6 +193,15 @@ In addition to these objective indicators, we have defined a number of intrinsic
 10 -  The system must guarantee several communication options for a variety of uses .
 ```
 
+# Biological processes:
+It is also preferable to allow computer systems to perform one or more operations similar to learning and decision making by imitating biological processes, with particular emphasis on human cognitive processes. At least one of the biological processes such as learning, reasoning and self-correction can be taken into account.
+
+```
+1 - learning ->  0 to 100% ;
+2 - reasoning ->  0 to 100% ;
+3 - self-correction ->  0 to 100% ;
+```
+
 # References:
 * [1] Pape Abdoulaye Barro, Jules Degila, Marco Zennaro, Samuel Fosso Wamba, T: Towards Smart and Sustainable Future Cities Based on Internet of Things for Developing Countries: What Approach for Africa?, EAI, http://dx.doi.org/10.4108/eai.11-9-2018.155481.
 
